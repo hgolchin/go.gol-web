@@ -1,2 +1,2 @@
 # go.gol-web
-a self introductory web site
+A self introductory and promotional web site
